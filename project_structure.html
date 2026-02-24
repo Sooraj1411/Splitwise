@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Likewise - Project Documentation</title>
+    <style>
+        :root {
+            --primary: #58CC02;
+            --secondary: #1CB0F6;
+            --dark: #1A1A1A;
+            --light: #F7F7F7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--light);
+        }
+
+        header {
+            background: var(--dark);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .file-list {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .file-item {
+            border-bottom: 1px solid #eee;
+            padding: 1rem 0;
+        }
+
+        .file-item:last-child {
+            border-bottom: none;
+        }
+
+        .file-name {
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            color: var(--secondary);
+            font-size: 1.1rem;
+        }
+
+        .file-desc {
+            margin-top: 0.5rem;
+            color: #666;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            margin-left: 10px;
+            background: #eee;
+        }
+
+        .tag-logic {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .tag-ui {
+            background: #fce4ec;
+            color: #c2185b;
+        }
+
+        .tag-config {
+            background: #f1f8e9;
+            color: #388e3c;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Likewise Project Structure</h1>
+        <p>A comprehensive guide to the files and architecture of the Splitwise clone.</p>
+    </header>
+
+    <div class="file-list">
+        <div class="file-item">
+            <span class="file-name">project_structure.html</span>
+            <span class="tag tag-config">Doc</span>
+            <div class="file-desc">This file! A live documentation of the project structure and file purposes.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">index.html</span>
+            <span class="tag tag-ui">UI</span>
+            <div class="file-desc">The main entry point for the web application.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/App.jsx</span>
+            <span class="tag tag-logic">Logic</span>
+            <div class="file-desc">Main application component that handles routing and global state.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/pages/Dashboard.jsx</span>
+            <span class="tag tag-ui">UI</span>
+            <div class="file-desc">Premium application dashboard with balances and group list.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/pages/GroupDetail.jsx</span>
+            <span class="tag tag-ui">UI</span>
+            <div class="file-desc">Detailed view of a group including expenses and member invitations.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/components/ProtectedRoute.jsx</span>
+            <span class="tag tag-logic">Logic</span>
+            <div class="file-desc">Higher-order component to restrict access to authenticated users only.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/pages/Login.jsx</span>
+            <span class="tag tag-ui">UI</span>
+            <div class="file-desc">Integrated Login and Signup page with premium styling.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">src/services/supabaseClient.js</span>
+            <span class="tag tag-logic">Logic</span>
+            <div class="file-desc">Configuration and initialization of the Supabase connection.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">tailwind.config.js</span>
+            <span class="tag tag-config">Config</span>
+            <div class="file-desc">Tailwind CSS configuration for custom colors and content paths.</div>
+        </div>
+
+        <div class="file-item">
+            <span class="file-name">postcss.config.js</span>
+            <span class="tag tag-config">Config</span>
+            <div class="file-desc">PostCSS configuration for utility-first CSS processing.</div>
+        </div>
+    </div>
+</body>
+
+</html>

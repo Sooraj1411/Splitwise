@@ -1,0 +1,11 @@
+services:
+  - type: static
+    name: splitwise-clone
+    env: static
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    envVars:
+      - key: VITE_SUPABASE_URL
+        value: https://sdxdziaoljqhzhickgib.supabase.co
+      - key: VITE_SUPABASE_ANON_KEY
+        value: sb_publishable_xbsSxQ8-s-S2Ae-Q9eAkCg_BtgvdEmP
